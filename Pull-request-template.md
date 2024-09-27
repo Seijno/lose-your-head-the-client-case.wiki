@@ -1,6 +1,6 @@
-Titel: Brach/doel/issue
+Titel: Branch/doel/issue
 
-# Brach/doel/issue
+# Branch/doel/issue
 Beschrijving in globaal wat je hebt gedaan + fixed issue die eraan gekoppeld is
 
 fixed #
@@ -12,7 +12,7 @@ fixed #
  
 ### Mobile
 
-## Wat is er veranderd
+## Wat er is verandert
 ### HTML
 Code snippet html/css/js
 ### CSS

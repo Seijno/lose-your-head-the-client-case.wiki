@@ -12,7 +12,7 @@ fixed #
  
 ### Mobile
 
-## Wat is er verandert
+## Wat is er veranderd
 ### HTML
 Code snippet html/css/js
 ### CSS
